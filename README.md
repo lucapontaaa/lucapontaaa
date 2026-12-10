@@ -7,4 +7,4 @@ I work on robotics and assistive devices, and I build tools that help students s
 - **[black_board](https://github.com/lucapontaaa/black_board)** — AI whiteboard tutor that explains topics by drawing step by step
 - **[SDC-beam-solver](https://github.com/lucapontaaa/SDC-beam-solver)** — symbolic, exam-style solver for straight beams in Structural Mechanics
 
-📍 Pisa, Italy
+📍 Pisa, Italy · [LinkedIn](https://www.linkedin.com/in/luca-pontarollo-a809953b6)
